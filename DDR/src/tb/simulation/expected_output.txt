@@ -1,0 +1,12 @@
+---------------------------------------
+DDR Memory Controller Simulation Started
+---------------------------------------
+Initialization Complete
+WRITE: Address =  10, Data = A5A5A5A5
+WRITE Completed
+READ: Address =  10
+READ DATA = A5A5A5A5
+TEST PASSED
+---------------------------------------
+Simulation Completed
+---------------------------------------
